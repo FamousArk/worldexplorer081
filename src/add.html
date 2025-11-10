@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+ <head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Discover Destinations</title>
+   <link rel="stylesheet" href="styles.css">
+ </head>
+ <body>
+    <div class="add-container">
+        <h2>Search for a Destination</h2>
+        <p class="subtitle">Use the search bar below to find a country via the external API and add it to your plan.</p>
+        
+        <form id="search-form" class="search-form-layout">
+            <input type="text" id="country-input" placeholder="Enter country name (e.g., Japan)" required>
+            <button type="submit" class="btn btn-primary search-btn">Search</button>
+        </form>
+        
+        <div id="results-container" class="results-container">
+            <p>Search results will appear here.</p>
+        </div>
+    </div>
+    
+    <script src="add.js"></script>
+ </body>
+</html>
